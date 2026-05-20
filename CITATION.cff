@@ -1,0 +1,82 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+
+title: "Operational Stopping in Bounded Collective Systems: Analysis Code and Derived Results"
+
+authors:
+  - family-names: "Song"
+    given-names: "BongKeun"
+    email: betasbk@gmail.com
+    affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)"
+    orcid: ""
+
+version: "1.0.0"
+date-released: "2026-05-19"
+license: MIT
+
+repository-code: "https://github.com/betasbk-bkg/Thesis"
+doi: "10.5281/zenodo.XXXXXXX"
+
+abstract: >
+  Analysis code and derived results supporting the manuscript
+  "Operational Stopping in Bounded Collective Systems: When More Agents Become
+  Counterproductive" (Scientific Reports, under review, 2026).
+  This repository contains utility-based stopping framework analyses across
+  three empirical domains: swarm robotics (Bingöl et al., 2026),
+  crowdsourced annotation (Snow et al., 2008), and swarm optimization
+  (Nitti et al., 2025). No simulation code is included; all analyses are
+  performed on parameters digitized or obtained from previously published sources.
+
+keywords:
+  - collective systems
+  - swarm robotics
+  - optimal stopping
+  - utility theory
+  - diminishing returns
+  - crowd intelligence
+  - scalability
+
+references:
+  - type: article
+    title: "Optimal Scalability-Aware Allocation of Swarm Robots: From Linear to Retrograde Performance via Marginal Gains"
+    authors:
+      - family-names: "Bingöl"
+        given-names: "Simay Atasoy"
+      - family-names: "Töpfer"
+        given-names: "Tobias"
+      - family-names: "Kosub"
+        given-names: "Sven"
+      - family-names: "Hamann"
+        given-names: "Heiko"
+      - family-names: "Reina"
+        given-names: "Andreagiovanni"
+    year: 2026
+    url: "https://arxiv.org/abs/2512.23431"
+
+  - type: conference-paper
+    title: "Cheap and Fast — But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks"
+    authors:
+      - family-names: "Snow"
+        given-names: "Rion"
+      - family-names: "O'Connor"
+        given-names: "Brendan"
+      - family-names: "Jurafsky"
+        given-names: "Daniel"
+      - family-names: "Ng"
+        given-names: "Andrew Y."
+    year: 2008
+    conference:
+      name: "Proceedings of EMNLP 2008"
+    start: 254
+    end: 263
+
+  - type: article
+    title: "A collective intelligence model for swarm robotics applications"
+    authors:
+      - family-names: "Nitti"
+        given-names: "A."
+    year: 2025
+    journal: "Nature Communications"
+    volume: 16
+    issue: 1
+    doi: "10.1038/s41467-025-61985-7"

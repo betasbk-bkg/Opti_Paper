@@ -1,0 +1,12 @@
+# Paper B — Analysis Code Dependencies
+# Operational Stopping in Bounded Collective Systems
+# BongKeun Song, FAU, 2026
+#
+# Install: pip install -r requirements.txt
+# Tested on Python 3.11+
+
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+openpyxl>=3.1.0

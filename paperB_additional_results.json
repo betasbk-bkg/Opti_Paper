@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "description": "Paper B Additional Experiments (beyond Bingöl)",
+    "timestamp": "2026-05-15 12:45:19",
+    "runtime_sec": 1.6,
+    "N_MAX": 500.0,
+    "lambda_values": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ]
+  },
+  "EXP1_family_robustness": {
+    "InvSqrt": {
+      "n_configs": 9,
+      "stop_rate": 77.77777777777779,
+      "mean_ratio": 0.42419727557938236,
+      "stop_by_lam": {
+        "0.1": 100.0,
+        "0.3": 100.0,
+        "0.5": 100.0,
+        "0.7": 88.88888888888889,
+        "0.9": 0.0
+      }
+    },
+    "Exponential": {
+      "n_configs": 9,
+      "stop_rate": 71.11111111111111,
+      "mean_ratio": 0.548770437763713,
+      "stop_by_lam": {
+        "0.1": 100.0,
+        "0.3": 100.0,
+        "0.5": 100.0,
+        "0.7": 55.55555555555556,
+        "0.9": 0.0
+      }
+    },
+    "Michaelis": {
+      "n_configs": 9,
+      "stop_rate": 75.55555555555556,
+      "mean_ratio": 0.41907252809697276,
+      "stop_by_lam": {
+        "0.1": 100.0,
+        "0.3": 100.0,
+        "0.5": 100.0,
+        "0.7": 77.77777777777779,
+        "0.9": 0.0
+      }
+    },
+    "Logarithmic": {
+      "n_configs": 9,
+      "stop_rate": 77.77777777777779,
+      "mean_ratio": 0.3207917592723948,
+      "stop_by_lam": {
+        "0.1": 100.0,
+        "0.3": 100.0,
+        "0.5": 100.0,
+        "0.7": 88.88888888888889,
+        "0.9": 0.0
+      }
+    },
+    "Logistic": {
+      "n_configs": 8,
+      "stop_rate": 65.0,
+      "mean_ratio": 0.6202431289640592,
+      "stop_by_lam": {
+        "0.1": 100.0,
+        "0.3": 100.0,
+        "0.5": 100.0,
+        "0.7": 25.0,
+        "0.9": 0.0
+      }
+    }
+  },
+  "EXP2_utility_sensitivity": {
+    "InvSqrt(C=1,β=3)": {
+      "N_sat": 157.0,
+      "utility_results": {
+        "0.1": {
+          "U1_linear": 19.0,
+          "U2_convex": 53.0,
+          "U3_concave": 7.0,
+          "U4_intermediate": 35.0,
+          "all_stop": true
+        },
+        "0.3": {
+          "U1_linear": 47.0,
+          "U2_convex": 92.0,
+          "U3_concave": 29.0,
+          "U4_intermediate": 69.0,
+          "all_stop": true
+        },
+        "0.5": {
+          "U1_linear": 83.0,
+          "U2_convex": 129.0,
+          "U3_concave": 67.0,
+          "U4_intermediate": 106.0,
+          "all_stop": true
+        },
+        "0.7": {
+          "U1_linear": 145.0,
+          "U2_convex": 180.0,
+          "U3_concave": 157.0,
+          "U4_intermediate": 162.0,
+          "all_stop": false
+        },
+        "0.9": {
+          "U1_linear": 357.0,
+          "U2_convex": 310.0,
+          "U3_concave": 500.0,
+          "U4_intermediate": 317.0,
+          "all_stop": false
+        }
+      }
+    },
+    "Exponential(C=1,r=0.05)": {
+      "N_sat": 79.0,
+      "utility_results": {
+        "0.1": {
+          "U1_linear": 20.0,
+          "U2_convex": 52.0,
+          "U3_concave": 1.0,
+          "U4_intermediate": 38.0,
+          "all_stop": true
+        },
+        "0.3": {
+          "U1_linear": 47.0,
+          "U2_convex": 72.0,
+          "U3_concave": 35.0,
+          "U4_intermediate": 60.0,
+          "all_stop": true
+        },
+        "0.5": {
+          "U1_linear": 64.0,
+          "U2_convex": 86.0,
+          "U3_concave": 56.0,
+          "U4_intermediate": 75.0,
+          "all_stop": false
+        },
+        "0.7": {
+          "U1_linear": 81.0,
+          "U2_convex": 100.0,
+          "U3_concave": 76.0,
+          "U4_intermediate": 90.0,
+          "all_stop": false
+        },
+        "0.9": {
+          "U1_linear": 108.0,
+          "U2_convex": 123.0,
+          "U3_concave": 107.0,
+          "U4_intermediate": 115.0,
+          "all_stop": false
+        }
+      }
+    },
+    "Michaelis(C=1,Km=20)": {
+      "N_sat": 132.0,
+      "utility_results": {
+        "0.1": {
+          "U1_linear": 13.0,
+          "U2_convex": 53.0,
+          "U3_concave": 1.0,
+          "U4_intermediate": 33.0,
+          "all_stop": true
+        },
+        "0.3": {
+          "U1_linear": 45.0,
+          "U2_convex": 89.0,
+          "U3_concave": 23.0,
+          "U4_intermediate": 68.0,
+          "all_stop": true
+        },
+        "0.5": {
+          "U1_linear": 80.0,
+          "U2_convex": 123.0,
+          "U3_concave": 65.0,
+          "U4_intermediate": 102.0,
+          "all_stop": true
+        },
+        "0.7": {
+          "U1_linear": 133.0,
+          "U2_convex": 167.0,
+          "U3_concave": 136.0,
+          "U4_intermediate": 149.0,
+          "all_stop": false
+        },
+        "0.9": {
+          "U1_linear": 280.0,
+          "U2_convex": 269.0,
+          "U3_concave": 375.0,
+          "U4_intermediate": 267.0,
+          "all_stop": false
+        }
+      }
+    },
+    "Logarithmic(C=1,k=0.5)": {
+      "N_sat": 212.0,
+      "utility_results": {
+        "0.1": {
+          "U1_linear": 8.0,
+          "U2_convex": 49.0,
+          "U3_concave": 1.0,
+          "U4_intermediate": 27.0,
+          "all_stop": true
+        },
+        "0.3": {
+          "U1_linear": 37.0,
+          "U2_convex": 97.0,
+          "U3_concave": 8.0,
+          "U4_intermediate": 68.0,
+          "all_stop": true
+        },
+        "0.5": {
+          "U1_linear": 88.0,
+          "U2_convex": 149.0,
+          "U3_concave": 61.0,
+          "U4_intermediate": 121.0,
+          "all_stop": true
+        },
+        "0.7": {
+          "U1_linear": 209.0,
+          "U2_convex": 229.0,
+          "U3_concave": 353.0,
+          "U4_intermediate": 213.0,
+          "all_stop": false
+        },
+        "0.9": {
+          "U1_linear": 500.0,
+          "U2_convex": 450.0,
+          "U3_concave": 500.0,
+          "U4_intermediate": 500.0,
+          "all_stop": false
+        }
+      }
+    }
+  },
+  "EXP3_failure_regime": {
+    "F1_lambda_break": {
+      "InvSqrt(β=1.0)": {
+        "N_sat": 69.0,
+        "lambda_break": 0.6985628140703518
+      },
+      "InvSqrt(β=5.0)": {
+        "N_sat": 239.0,
+        "lambda_break": 0.7510201005025126
+      },
+      "Michaelis(Km=10)": {
+        "N_sat": 95.0,
+        "lambda_break": 0.6890251256281408
+      },
+      "Michaelis(Km=100)": {
+        "N_sat": 270.0,
+        "lambda_break": 0.7367135678391961
+      },
+      "Exponential(r=0.01)": {
+        "N_sat": 240.0,
+        "lambda_break": 0.6890251256281408
+      }
+    },
+    "F2_slow_saturation": {
+      "Exp(r=0.001)": {
+        "N_sat": 500.0,
+        "N_star": 1.0,
+        "stop": true
+      },
+      "Exp(r=0.003)": {
+        "N_sat": 462.0,
+        "N_star": 135.0,
+        "stop": true
+      },
+      "Exp(r=0.010)": {
+        "N_sat": 240.0,
+        "N_star": 161.0,
+        "stop": true
+      },
+      "Exp(r=0.030)": {
+        "N_sat": 114.0,
+        "N_star": 90.0,
+        "stop": true
+      },
+      "Exp(r=0.100)": {
+        "N_sat": 46.0,
+        "N_star": 39.0,
+        "stop": true
+      }
+    },
+    "F3_cost_scale": {
+      "0.001": {
+        "N_star": 500.0,
+        "stop": false
+      },
+      "0.01": {
+        "N_star": 500.0,
+        "stop": false
+      },
+      "0.1": {
+        "N_star": 383.0,
+        "stop": false
+      },
+      "1.0": {
+        "N_star": 83.0,
+        "stop": true
+      },
+      "10.0": {
+        "N_star": 18.0,
+        "stop": true
+      }
+    },
+    "F4_logistic_inflection": {
+      "5": {
+        "N_sat": 51.0,
+        "N_star": 44.0,
+        "stop": true
+      },
+      "20": {
+        "N_sat": 66.0,
+        "N_star": 59.0,
+        "stop": true
+      },
+      "50": {
+        "N_sat": 96.0,
+        "N_star": 89.0,
+        "stop": true
+      },
+      "100": {
+        "N_sat": 146.0,
+        "N_star": 139.0,
+        "stop": true
+      },
+      "200": {
+        "N_sat": 246.0,
+        "N_star": 239.0,
+        "stop": true
+      }
+    }
+  },
+  "EXP4_theorem_proof": {
+    "InvSqrt": {
+      "n_configs": 50,
+      "n_tests": 150,
+      "n_pass": 150,
+      "pass_rate": 100.0,
+      "fail_cases": []
+    },
+    "Exponential": {
+      "n_configs": 50,
+      "n_tests": 132,
+      "n_pass": 112,
+      "pass_rate": 84.84848484848484,
+      "fail_cases": [
+        {
+          "params": "(0.9630265895704372, 0.05361198468403061)",
+          "lam": 0.7,
+          "N_star": 76.0,
+          "N_sat": 75.0
+        },
+        {
+          "params": "(0.9718790609370292, 0.16258347401506132)",
+          "lam": 0.7,
+          "N_star": 32.0,
+          "N_sat": 31.0
+        },
+        {
+          "params": "(0.8533615026041694, 0.17493481508660497)",
+          "lam": 0.7,
+          "N_star": 30.0,
+          "N_sat": 30.0
+        }
+      ]
+    },
+    "Michaelis": {
+      "n_configs": 50,
+      "n_tests": 66,
+      "n_pass": 66,
+      "pass_rate": 100.0,
+      "fail_cases": []
+    },
+    "Logarithmic": {
+      "n_configs": 50,
+      "n_tests": 150,
+      "n_pass": 150,
+      "pass_rate": 100.0,
+      "fail_cases": []
+    },
+    "Logistic": {
+      "n_configs": 50,
+      "n_tests": 12,
+      "n_pass": 8,
+      "pass_rate": 66.66666666666667,
+      "fail_cases": [
+        {
+          "params": "(0.8222394964612303, [0.12389376564362889, 6.078596252904811])",
+          "lam": 0.7,
+          "N_star": 45.0,
+          "N_sat": 45.0
+        },
+        {
+          "params": "(0.9168628623846201, [0.18517370157364837, 9.317406132438498])",
+          "lam": 0.7,
+          "N_star": 38.0,
+          "N_sat": 37.0
+        },
+        {
+          "params": "(0.9621106661563665, [0.19809141939724167, 19.289604654835177])",
+          "lam": 0.7,
+          "N_star": 47.0,
+          "N_sat": 46.0
+        }
+      ]
+    },
+    "overall": {
+      "total_tests": 510,
+      "total_pass": 486,
+      "pass_rate": 95.29411764705883
+    }
+  }
+}
